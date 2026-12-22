@@ -46,7 +46,7 @@ def ask_rag(user_question: str) -> str:
         model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
-            temperature=1.0,
+            temperature=0.0,
             system_instruction=system_rules,
         )
     )
